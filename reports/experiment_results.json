@@ -1,0 +1,69 @@
+{
+  "dataset": "CIFAR-10 test split",
+  "num_test_samples": 10000,
+  "experiments": [
+    {
+      "architecture": "baseline",
+      "parameters": 545098,
+      "checkpoint": "models/week4_baseline.pth",
+      "checkpoint_epoch": 13,
+      "validation_accuracy": 0.7226,
+      "test_loss": 0.7948804657936096,
+      "test_accuracy": 0.7232,
+      "per_class_accuracy": {
+        "airplane": 0.813,
+        "automobile": 0.870,
+        "bird": 0.582,
+        "cat": 0.485,
+        "deer": 0.627,
+        "dog": 0.667,
+        "frog": 0.824,
+        "horse": 0.756,
+        "ship": 0.808,
+        "truck": 0.800
+      }
+    },
+    {
+      "architecture": "batchnorm",
+      "parameters": 545194,
+      "checkpoint": "models/week4_batchnorm.pth",
+      "checkpoint_epoch": 15,
+      "validation_accuracy": 0.7138,
+      "test_loss": 0.812685918712616,
+      "test_accuracy": 0.7165,
+      "per_class_accuracy": {
+        "airplane": 0.768,
+        "automobile": 0.842,
+        "bird": 0.566,
+        "cat": 0.475,
+        "deer": 0.625,
+        "dog": 0.656,
+        "frog": 0.834,
+        "horse": 0.760,
+        "ship": 0.808,
+        "truck": 0.831
+      }
+    },
+    {
+      "architecture": "residual",
+      "parameters": 156074,
+      "checkpoint": "models/week4_residual.pth",
+      "checkpoint_epoch": 14,
+      "validation_accuracy": 0.8046,
+      "test_loss": 0.5676763647079468,
+      "test_accuracy": 0.8001,
+      "per_class_accuracy": {
+        "airplane": 0.832,
+        "automobile": 0.901,
+        "bird": 0.674,
+        "cat": 0.608,
+        "deer": 0.804,
+        "dog": 0.733,
+        "frog": 0.830,
+        "horse": 0.819,
+        "ship": 0.907,
+        "truck": 0.893
+      }
+    }
+  ]
+}

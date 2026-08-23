@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cifar10-classifier-project"
+version = "0.1.0"
+description = "A config-driven PyTorch CIFAR-10 classifier"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["torch", "torchvision", "PyYAML>=6.0"]
+
+[project.urls]
+Repository = "https://github.com/wlysouo/cifar10_classifier"
+Issues = "https://github.com/wlysouo/cifar10_classifier/issues"
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+cifar10-train = "cifar10_classifier.train:main"
+cifar10-evaluate = "cifar10_classifier.evaluate:main"
+cifar10-predict = "cifar10_classifier.predict:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
